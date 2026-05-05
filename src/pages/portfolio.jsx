@@ -12,25 +12,32 @@ import IconButton from "@mui/material/IconButton";
 import SearchIcon from "@mui/icons-material/Search";
 import StarDivider from "../components/starDivider";
 
+import cabinImg from "../assets/img/portfolio/cabin.png";
+import cakeImg from "../assets/img/portfolio/cake.png";
+import circusImg from "../assets/img/portfolio/circus.png";
+import gameImg from "../assets/img/portfolio/game.png";
+import safeImg from "../assets/img/portfolio/safe.png";
+import submarineImg from "../assets/img/portfolio/submarine.png";
+
 const portfolioItems = [
   {
     id: 1,
     name: "Cabin",
-    image: "/src/assets/img/portfolio/cabin.png",
+    image: cabinImg,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.",
   },
   {
     id: 2,
     name: "Cake",
-    image: "/src/assets/img/portfolio/cake.png",
+    image: cakeImg,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.",
   },
   {
     id: 3,
     name: "Circus",
-    image: "/src/assets/img/portfolio/circus.png",
+    image: circusImg,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.",
   },
@@ -38,42 +45,42 @@ const portfolioItems = [
   {
     id: 4,
     name: "Game",
-    image: "/src/assets/img/portfolio/game.png",
+    image: gameImg,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.",
   },
   {
     id: 5,
     name: "Safe",
-    image: "/src/assets/img/portfolio/safe.png",
+    image: safeImg,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.",
   },
   {
     id: 6,
     name: "Submarine",
-    image: "/src/assets/img/portfolio/submarine.png",
+    image: submarineImg,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.",
   },
   {
     id: 7,
     name: "Game",
-    image: "/src/assets/img/portfolio/game.png",
+    image: submarineImg,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.",
   },
   {
     id: 8,
     name: "Safe",
-    image: "/src/assets/img/portfolio/safe.png",
+    image: submarineImg,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.",
   },
   {
     id: 9,
     name: "Submarine",
-    image: "/src/assets/img/portfolio/submarine.png",
+    image: submarineImg,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.",
   },
