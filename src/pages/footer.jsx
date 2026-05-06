@@ -27,7 +27,7 @@ function Footer() {
       <Container maxWidth="md" sx={{ py: 5 }}>
         <Grid container spacing={4}>
           {/* Location Section */}
-          <Grid item xs={12} md={4}>
+          <Grid xs={12} md={4}>
             <Box sx={{ textAlign: "center" }}>
               <Typography
                 variant="h6"
@@ -49,7 +49,7 @@ function Footer() {
           </Grid>
 
           {/* Around the Web Section */}
-          <Grid item xs={12} md={4}>
+          <Grid xs={12} md={4}>
             <Box sx={{ textAlign: "center" }}>
               <Typography
                 variant="h6"
@@ -93,7 +93,7 @@ function Footer() {
           </Grid>
 
           {/* About Freelancer Section */}
-          <Grid item xs={12} md={4}>
+          <Grid xs={12} md={4}>
             <Box sx={{ textAlign: "center" }}>
               <Typography
                 variant="h6"
